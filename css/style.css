@@ -1,0 +1,39 @@
+/* .hero {
+    margin-top: 120px;
+} */
+
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background-image: url("../images/post-office-vector.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-overlay {
+    background: rgba(228, 207, 207, 0.9); /* dark overlay */
+    min-height: 100vh;
+    width: 100%;
+}
+
+.hero h1{
+    color: #fb0a0a;
+}
+
+.hero p {
+    color: #201e1e;
+}
+
+.logo-img {
+    width: 40px;   /* adjust: 30–50px */
+    height: auto;
+}
+.nav-item {
+    border-radius: 20px;
+    background-color: rgb(92, 6, 6);
+}
+.navbar-nav{
+    gap: 10px;
+}
